@@ -1,0 +1,5 @@
+﻿displayName = TerrariaMod
+author = 您的名字
+version = 1.0.0
+description = 这是一个自定义的泰拉瑞亚模组，添加了新的物品和功能
+homepage = https://github.com/yourusername/MyTerrariaMod

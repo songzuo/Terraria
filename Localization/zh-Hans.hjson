@@ -1,0 +1,78 @@
+{
+  "Mods": {
+    "TerrariaMod": {
+      "DisplayName": "体系模组",
+      "Description": "一个包含四大体系的泰拉瑞亚模组"
+    }
+  },
+  "Items": {
+    "CultivationSword": {
+      "DisplayName": "修仙剑",
+      "Tooltip": "修仙体系的入门武器"
+    },
+    "CultivationHelmet": {
+      "DisplayName": "修仙头盔",
+      "Tooltip": "修仙体系的专属头盔\n只有修仙体系才能发挥其真正威力"
+    },
+    "TechnologyGun": {
+      "DisplayName": "科技枪",
+      "Tooltip": "科技体系的入门武器"
+    },
+    "TechnologyHelmet": {
+      "DisplayName": "科技头盔",
+      "Tooltip": "科技体系的专属头盔\n只有科技体系才能发挥其真正威力"
+    },
+    "MartialFist": {
+      "DisplayName": "武道拳套",
+      "Tooltip": "武道体系的入门武器"
+    },
+    "MartialHelmet": {
+      "DisplayName": "武带头盔",
+      "Tooltip": "武道体系的专属头盔\n只有武道体系才能发挥其真正威力"
+    },
+    "ArcaneStaff": {
+      "DisplayName": "奥术法杖",
+      "Tooltip": "奥术体系的入门武器"
+    },
+    "ArcaneHelmet": {
+      "DisplayName": "奥术头盔",
+      "Tooltip": "奥术体系的专属头盔\n只有奥术体系才能发挥其真正威力"
+    },
+    "DeathStorageKey": {
+      "DisplayName": "死亡空间钥匙",
+      "Tooltip": "打开死亡空间，查看保存的物品"
+    },
+    "CultivationSummon": {
+      "DisplayName": "修仙祭坛",
+      "Tooltip": "召唤修仙老祖\n测试用召唤物"
+    }
+  },
+  "NPCs": {
+    "CultivationBoss": {
+      "DisplayName": "修仙老祖"
+    },
+    "TechnologyBoss": {
+      "DisplayName": "科技界守护者"
+    },
+    "MartialBoss": {
+      "DisplayName": "武道界守护者"
+    },
+    "ArcaneBoss": {
+      "DisplayName": "奥术界守护者"
+    }
+  },
+  "Projectiles": {
+    "CultivationProjectile": {
+      "DisplayName": "修仙弹幕"
+    },
+    "TechnologyProjectile": {
+      "DisplayName": "科技弹幕"
+    },
+    "MartialProjectile": {
+      "DisplayName": "武道弹幕"
+    },
+    "ArcaneProjectile": {
+      "DisplayName": "奥术弹幕"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "Mods": {
+    "TerrariaMod": {
+      "DisplayName": "System Mod",
+      "Description": "A Terraria mod with four major systems"
+    }
+  },
+  "Items": {
+    "CultivationSword": {
+      "DisplayName": "Cultivation Sword",
+      "Tooltip": "Entry weapon for the Cultivation system"
+    },
+    "CultivationHelmet": {
+      "DisplayName": "Cultivation Helmet",
+      "Tooltip": "Exclusive helmet for the Cultivation system\nOnly the Cultivation system can unleash its true power"
+    },
+    "TechnologyGun": {
+      "DisplayName": "Technology Gun",
+      "Tooltip": "Entry weapon for the Technology system"
+    },
+    "TechnologyHelmet": {
+      "DisplayName": "Technology Helmet",
+      "Tooltip": "Exclusive helmet for the Technology system\nOnly the Technology system can unleash its true power"
+    },
+    "MartialFist": {
+      "DisplayName": "Martial Fist",
+      "Tooltip": "Entry weapon for the Martial system"
+    },
+    "MartialHelmet": {
+      "DisplayName": "Martial Helmet",
+      "Tooltip": "Exclusive helmet for the Martial system\nOnly the Martial system can unleash its true power"
+    },
+    "ArcaneStaff": {
+      "DisplayName": "Arcane Staff",
+      "Tooltip": "Entry weapon for the Arcane system"
+    },
+    "ArcaneHelmet": {
+      "DisplayName": "Arcane Helmet",
+      "Tooltip": "Exclusive helmet for the Arcane system\nOnly the Arcane system can unleash its true power"
+    },
+    "DeathStorageKey": {
+      "DisplayName": "Death Storage Key",
+      "Tooltip": "Open the death storage to view saved items"
+    },
+    "CultivationSummon": {
+      "DisplayName": "Cultivation Altar",
+      "Tooltip": "Summon the Cultivation Guardian\nTest summon item"
+    }
+  },
+  "NPCs": {
+    "CultivationBoss": {
+      "DisplayName": "Cultivation Guardian"
+    },
+    "TechnologyBoss": {
+      "DisplayName": "Technology Guardian"
+    },
+    "MartialBoss": {
+      "DisplayName": "Martial Guardian"
+    },
+    "ArcaneBoss": {
+      "DisplayName": "Arcane Guardian"
+    }
+  },
+  "Projectiles": {
+    "CultivationProjectile": {
+      "DisplayName": "Cultivation Projectile"
+    },
+    "TechnologyProjectile": {
+      "DisplayName": "Technology Projectile"
+    },
+    "MartialProjectile": {
+      "DisplayName": "Martial Projectile"
+    },
+    "ArcaneProjectile": {
+      "DisplayName": "Arcane Projectile"
+    }
+  }
+}

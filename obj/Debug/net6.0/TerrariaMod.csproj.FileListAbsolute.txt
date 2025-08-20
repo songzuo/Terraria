@@ -1,0 +1,4 @@
+C:\Users\Administrator\TerrariaMod\obj\Debug\net6.0\TerrariaMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\TerrariaMod\obj\Debug\net6.0\TerrariaMod.AssemblyInfoInputs.cache
+C:\Users\Administrator\TerrariaMod\obj\Debug\net6.0\TerrariaMod.AssemblyInfo.cs
+C:\Users\Administrator\TerrariaMod\obj\Debug\net6.0\TerrariaMod.csproj.CoreCompileInputs.cache
